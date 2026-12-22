@@ -117,6 +117,27 @@ export const FEATURED_AI_PROJECTS = [
 // 偏畫面表現的 AI 協作作品，獨立放在 /ai-works
 export const AI_SHOWCASE_PROJECTS = [
   {
+    name: '臺南藝術雙年展 迴圈／打開的環(AI-assisted development)',
+    description:
+      '原生 JavaScript(ES Modules)· Vite · Three.js / WebGL · GLSL · GSAP · Blender 建模 + glTF-Transform 模型壓縮',
+    role: 'AI協作開發',
+    duration: '2026.12',
+    highlight:
+      '往下捲動走一趟湯德章紀念公園圓環的 3D 導覽：開場 → 木環 → 迎風 → 文學館 → 消防廳 → 收尾,每換一站先拉回全島遠景再推近,點側邊索引可直接運鏡過去。 捲動位置與鏡頭一對一對應,往回捲會原路倒退,減少動態偏好的使用者改為直接切換; 環境遮蔽只用深度圖估算、不重畫場景,再與米白紙色、四角雲霧、底片顆粒一起在顯影 shader 合成; 陰影圖每秒只重畫 12 次,中間畫格把舊陰影跟著島旋轉,影子不抖; 轉動時依幀時間逐級降解析度,靜止才切回高解析度; Blender 匯出的模型用自寫腳本抽稀樹葉、加低面數影子替身、收回倒角; 島緣的 TAINAN 小字沿量出的海岸線等速繞行,滑鼠游標是會依移動速度展開的木環。',
+    tags: [
+      'JavaScript (ES6+)',
+      'Three.js 渲染技術',
+      'GLSL Shader',
+      '捲動驅動動畫',
+      'GSAP',
+      '效能調校(動態解析度／陰影排程)',
+      'Blender 建模',
+    ],
+    repo: 'https://github.com/fabio7621/tainan_loop_art',
+    link: 'https://fabio7621.github.io/tainan_loop_art/',
+    image: 'tainan.jpg',
+  },
+  {
     name: 'Web Portfolio 宣傳單 玻璃瓶竹筏(AI-assisted development)',
     description:
       'Vue 3 + Vite · Three.js / WebGL · GLSL · 3D 場景 + 2D 海報排版',

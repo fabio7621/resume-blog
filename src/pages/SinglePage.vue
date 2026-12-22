@@ -2,6 +2,7 @@
 import SectionHeading from "../components/SectionHeading.vue";
 import TagBadge from "../components/TagBadge.vue";
 import ProjectGrid from "../components/ProjectGrid.vue";
+import JobSearchCaseStudy from "../components/JobSearchCaseStudy.vue";
 import { useProjectGallery } from "../composables/useProjectGallery";
 import {
   PERSONAL_PROJECTS,
@@ -416,6 +417,14 @@ const contactChannels = [
         </p>
       </a>
     </div>
+
+    <div class="mt-12">
+      <SectionHeading
+        title="ai in daily life"
+        subtitle="用 AI 解決生活上的問題"
+      />
+      <JobSearchCaseStudy />
+    </div>
   </section>
 
   <!-- Portfolio -->
@@ -436,7 +445,22 @@ const contactChannels = [
     </p>
 
     <div class="mt-12">
-      <SectionHeading title="works" subtitle="個人專案" />
+      <!-- 按鈕和標題都留 mb-6，items-end 才會讓兩者底部對齊 -->
+      <div class="flex flex-wrap items-end justify-between gap-x-4">
+        <SectionHeading title="works" subtitle="個人專案" />
+        <RouterLink
+          :to="{ name: 'ai-works' }"
+          class="mb-6 inline-flex items-center gap-2 rounded-md px-4 py-2 font-mono text-sm transition-colors"
+          :style="{
+            border: '1px solid var(--color-accent)',
+            color: 'var(--color-accent)',
+            backgroundColor: 'var(--color-surface)',
+          }"
+        >
+          <span aria-hidden="true">▸</span>
+          AI 協作視覺作品（{{ AI_SHOWCASE_PROJECTS.length }}）
+        </RouterLink>
+      </div>
       <ProjectGrid :projects="PERSONAL_PROJECTS" />
     </div>
 
@@ -449,19 +473,6 @@ const contactChannels = [
         先寫規格再交給 AI 實作，由我負責拆需求、定規則與驗收。
       </p>
       <ProjectGrid :projects="FEATURED_AI_PROJECTS" />
-
-      <RouterLink
-        :to="{ name: 'ai-works' }"
-        class="mt-8 inline-flex items-center gap-2 rounded-md px-4 py-2 font-mono text-sm transition-colors"
-        :style="{
-          border: '1px solid var(--color-accent)',
-          color: 'var(--color-accent)',
-          backgroundColor: 'var(--color-surface)',
-        }"
-      >
-        <span aria-hidden="true">▸</span>
-        更多 AI 協作視覺作品（{{ AI_SHOWCASE_PROJECTS.length }}）
-      </RouterLink>
     </div>
   </section>
 
