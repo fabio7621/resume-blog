@@ -17,7 +17,7 @@ const PIPELINE_STEPS = [
   },
   {
     cmd: 'filter',
-    desc: '先用標題排除全端、資深、後端職缺，再打開完整 JD；欄位和內文寫的年資不一致時，採用比較嚴格的那個',
+    desc: '先用標題排除明顯不符的職缺，再打開完整 JD；欄位和內文寫的年資不一致時，採用比較嚴格的那個',
   },
   {
     cmd: 'evaluate',
@@ -37,25 +37,25 @@ const PIPELINE_STEPS = [
 const EVALUATION_LEVELS = [
   {
     label: '優先投遞',
-    rule: 'Vue 為主或框架不限、1–2 年、沒有明顯風險',
+    rule: '條件都符合，沒有明顯風險',
     tint: 'rgba(34, 197, 94, 0.14)',
     dot: '#22c55e',
   },
   {
     label: '最值得一試',
-    rule: '和設計／UI 背景很合，但有一個風險（如要 3 年、TypeScript 必備）',
+    rule: '方向很合，但有一項條件落差',
     tint: 'rgba(249, 115, 22, 0.14)',
     dot: '#f97316',
   },
   {
     label: '可以試',
-    rule: '有風險但可以投，如只用 React、派遣、偏 jQuery',
+    rule: '有落差，但值得投投看',
     tint: 'transparent',
     dot: 'var(--color-muted)',
   },
   {
     label: '已排除',
-    rule: '偏全端、要求 3–5 年以上、技術方向不符',
+    rule: '技術方向明顯不符',
     tint: 'transparent',
     dot: 'var(--color-border)',
   },
