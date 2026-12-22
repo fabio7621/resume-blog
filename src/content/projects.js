@@ -117,6 +117,27 @@ export const FEATURED_AI_PROJECTS = [
 // 偏畫面表現的 AI 協作作品，獨立放在 /ai-works
 export const AI_SHOWCASE_PROJECTS = [
   {
+    name: 'TOUGE RUSH 榛名山・伊呂波坂(AI-assisted development)',
+    description:
+      '原生 JavaScript(ES Modules)· Three.js / WebGL · Web Audio API · Gamepad API · esbuild 單檔打包 · Node 自動化測試',
+    role: 'AI協作開發',
+    duration: '2026.12',
+    highlight:
+      '日系山道街機風格的夜間賽車網頁遊戲,發布到 Threads 後累積超過 3 萬次瀏覽。 兩條山道(榛名山 5.2 km、伊呂波坂 6.4 km)× 上下坡 × 晴雨夜,可選 AE86、EVO IV、FD3S 跑計時挑戰或雙車追走; 物理固定每秒 120 步,以行進角與側滑角計算車身,重心轉移與手煞車會影響抓地力,順彎甩尾出彎可拿 BOOST; 追走對手分三種強度,會預判進攻路線提早封線、並排後不再換線,保留換邊反攻的空間; 雨夜路面映出車燈與路燈倒影,加上雨絲與後輪水花; 引擎、胎噪、渦輪洩壓音效都由 Web Audio 即時合成,原創配樂由 Python 腳本合成; 支援自訂鍵盤、Xbox / PS 手把、手機觸控方向盤與自動油門,完賽會拍下賽道照片合成 1080×1350 分享圖; 遊戲規則與畫面分離,物理、碰撞與對手行為都能在 Node 上用模擬駕駛測試。',
+    tags: [
+      'JavaScript (ES6+)',
+      'Three.js 渲染技術',
+      '物理運動模擬',
+      '對手 AI',
+      'Web Audio API',
+      'Gamepad API / 觸控操作',
+      'Node 自動化測試',
+    ],
+    repo: 'https://github.com/fabio7621/Haruna',
+    link: 'https://fabio7621.github.io/Haruna/',
+    image: 'haruna.jpg',
+  },
+  {
     name: '臺南藝術雙年展 迴圈／打開的環(AI-assisted development)',
     description:
       '原生 JavaScript(ES Modules)· Vite · Three.js / WebGL · GLSL · GSAP · Blender 建模 + glTF-Transform 模型壓縮',
